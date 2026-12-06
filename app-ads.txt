@@ -1,1 +1,2 @@
-# app-ads.txt for The Lost Astronaut — ad network lines are added when networks are connected
+# app-ads.txt for The Lost Astronaut (aibrosgames)
+google.com, pub-6246350872992668, DIRECT, f08c47fec0942fa0
