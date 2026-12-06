@@ -1,0 +1,1 @@
+# app-ads.txt for The Lost Astronaut — ad network lines are added when networks are connected
